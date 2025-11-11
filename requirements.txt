@@ -1,0 +1,16 @@
+# Core API clients
+mistralai>=1.0.0
+openai>=1.0.0
+
+# PDF processing
+pdf2image>=1.16.0
+Pillow>=10.0.0
+
+# GCP integration
+google-cloud-storage>=2.10.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Optional but recommended
+pandas>=2.0.0  # For CSV analysis (uncomment if needed)
