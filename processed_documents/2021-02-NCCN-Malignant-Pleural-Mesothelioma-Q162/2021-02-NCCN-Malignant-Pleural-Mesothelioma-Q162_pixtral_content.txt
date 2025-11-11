@@ -1,0 +1,682 @@
+
+--- Page 1 (Pixtral) ---
+Certainly! Here is the extracted text from the provided image, with attention to the specified details:
+
+---
+
+**NCCN Clinical Practice Guidelines in Oncology (NCCN Guidelines®)**
+
+**Malignant Pleural Mesothelioma**
+
+Version 2.2021 — February 16, 2021
+
+[NCCN.org](http://NCCN.org)
+
+[NCCN Guidelines for Patients®](http://NCCN.org)
+
+Continue
+
+---
+
+Version 2.2021, 02/16/21 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+---
+
+**Explanation:**
+
+The image is a cover page of a clinical practice guideline document from the National Comprehensive Cancer Network (NCCN) regarding Malignant Pleural Mesothelioma. The document is version 2.2021, dated February 16, 2021. 
+
+No specific drug names, dosages, treatment schedules, numbers and measurements, tables, structured data, patient characteristics, survival data, or outcomes are provided on this cover page.
+
+--- Page 2 (Pixtral) ---
+The document image you provided is a list of people involved in creating the "NCCN Guidelines Version 2.2021 Malignant Pleural Mesothelioma." It does not contain any of the specific medical details you are requesting such as drug names, dosages, treatment schedules, numbers, measurements, tables, patient characteristics, or survival data and outcomes.
+
+Here is the extracted text exactly as it appears on the document:
+
+```
+National Comprehensive Cancer Network®
+
+NCCN Guidelines Version 2.2021
+Malignant Pleural Mesothelioma
+
+NCCN Guidelines Index
+Table of Contents
+Discussion
+
+*David S. Ettinger, MD/Chair †
+The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+
+*Douglas E. Wood, MD/Vice Chair ¶
+Fred Hutchinson Cancer Research Center/Seattle Cancer Care Alliance
+
+Dara L. Aisner, MD, PhD ≠
+University of Colorado Cancer Center
+
+Wallace Akerley, MD ‡
+Huntsman Cancer Institute at the University of Utah
+
+Jessica R. Bauman, MD ‡ †
+Fox Chase Cancer Center
+
+Ankit Bharat, MD ¶
+Robert H. Lurie Comprehensive Cancer Center of Northwestern University
+
+Debora S. Bruno, MD, MS †
+Case Comprehensive Cancer Center/University Hospitals Seidman Cancer Center and Cleveland Clinic Taussig Cancer Institute
+
+Joe Y. Chang, MD, PhD §
+The University of Texas MD Anderson Cancer Center
+
+Lucian R. Chirieac, MD ≠
+Dana-Farber/Brigham and Women’s Cancer Center
+
+Thomas A. D’Amico, MD ¶
+Duke Cancer Institute
+
+Thomas J. Dilling, MD, MS §
+Moffitt Cancer Center
+
+Jonathan Dowell, MD †
+UT Southwestern Simmons Comprehensive Cancer Center
+
+Scott Gettinger, MD † ‖
+Yale Cancer Center/Smilow Cancer Hospital
+
+Travis E. Grotz, MD ¶
+Mayo Clinic Cancer Center
+
+Matthew A. Gubens, MD, MS †
+UCSF Helen Diller Family Comprehensive Cancer Center
+
+Aparajita Hegde, MD †
+O’Neal Comprehensive Cancer Center at UAB
+
+Mark Hennon, MD ¶
+Roswell Park Comprehensive Cancer Center
+
+Rudy P. Lackner, MD ¶
+Fred & Pamela Buffett Cancer Center
+
+Michael Lanuti, MD ¶
+Massachusetts General Hospital Cancer Center
+
+Ticiana A. Leal, MD †
+University of Wisconsin Carbone Cancer Center
+
+Jules Lin, MD †
+University of Michigan Rogel Cancer Center
+
+Billy W. Loo, Jr., MD, PhD §
+Stanford Cancer Institute
+
+Christine M. Lovly, MD, PhD †
+Vanderbilt-Ingram Cancer Center
+
+Renato G. Martins, MD, MPH †
+Fred Hutchinson Cancer Research Center/Seattle Cancer Care Alliance
+
+Erminia Massarelli, MD †
+City of Hope National Medical Center
+
+Daniel Morgensztern, MD †
+Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine
+
+Thomas Ng, MD †
+The University of Tennessee Health Science Center
+
+Gregory A. Otterson, MD †
+The Ohio State University Comprehensive Cancer Center - James Cancer Hospital and Solove Research Institute
+
+Jose M. Pacheco, MD †
+University of Colorado Cancer Center
+
+Sandip P. Patel, MD § † ‖
+UC San Diego Moores Cancer Center
+
+Gregory J. Riely, MD, PhD † ‖
+Memorial Sloan Kettering Cancer Center
+
+Steven E. Schild, MD §
+Mayo Clinic Cancer Center
+
+Theresa A. Shapiro, MD, PhD ≠
+The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+
+Aditi P. Singh, MD †
+Abramson Cancer Center at the University of Pennsylvania
+
+James Stevenson, MD †
+Case Comprehensive Cancer Center/University Hospitals Seidman Cancer Center and Cleveland Clinic Taussig Cancer Institute
+
+Alda Tam, MD ¶
+The University of Texas MD Anderson Cancer Center
+
+Tawee Tanvetyanon, MD, MPH †
+Moffitt Cancer Center
+
+Jane Yanagawa, MD ¶
+UCLA Jonsson Comprehensive Cancer Center
+
+Stephen C. Yang, MD ¶
+The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins
+
+NCCN
+Kristina Gregory, RN, MSN, OCN
+Miranda Hughes, PhD
+
+¶ Hematology/Hematology oncology ¶ Surgery/Surgical oncology
+‖ Internal medicine ≠ Diagnostic/Interventional radiology
+† Medical oncology ≠ Pathology
+≠ Patient advocacy § Radiation oncology/Radiotherapy
+* Discussion Section Writing Committee
+
+Printed by Athanasioss Keortas on 4/3/2021 12:53:58 PM. For personal use only. Not approved for distribution. Copyright © 2021 National Comprehensive Cancer Network, Inc. All Rights Reserved.
+
+Version 2.2021. 02/16/2021 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+```
+
+--- Page 3 (Pixtral) ---
+The image provided is the cover page and the table of contents from the "NCCN Guidelines Version 2.2021 for Malignant Pleural Mesothelioma." Below is the extracted text, with attention to the points specified:
+
+---
+
+**National Comprehensive Cancer Network® (NCCN®)**
+
+**NCCN Guidelines® Version 2.2021**
+**Malignant Pleural Mesothelioma**
+
+Printed by Athanasiou Kleontas on 4/3/2021 12:53:58 PM. For personal use only. Not approved for distribution. Copyright © 2021 National Comprehensive Cancer Network, Inc. All Rights Reserved.
+
+**NCCN Malignant Pleural Mesothelioma Panel Members**
+**Summary of Guidelines Updates**
+
+**Initial Evaluation (MPM-1)**
+**Pretreatment Evaluation (MPM-2)**
+**Clinical Stage I–IIIA and Epithelioid or Biphasic Histology: Surgical Evaluation (MPM-2)**
+**Clinical Stage IIIB or IV, Sarcomatoid, or Medically Inoperable: Treatment (MPM-2)**
+**Clinical Stage I–IIIA and Epithelioid or Biphasic Histology: Treatment (MPM-3)**
+**Principles of Systemic Therapy (MPM-A)**
+**Principles of Supportive Care (MPM-B)**
+**Principles of Surgery (MPM-C)**
+**Principles of Radiation Therapy (MPM-D)**
+
+**Staging (ST-1)**
+
+**Clinical Trials:** NCCN believes that the best management for any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+To find clinical trials online at NCCN Member Institutions, click here: [nccn.org/clinical_trials/member_institutions.html](http://nccn.org/clinical_trials/member_institutions.html).
+
+**NCCN Categories of Evidence and Consensus:** All recommendations are category 2A unless otherwise indicated.
+See NCCN Categories of Evidence and Consensus.
+
+**NCCN Categories of Preference:** All recommendations are considered appropriate.
+See NCCN Categories of Preference.
+
+---
+
+**Footer Information:**
+
+The NCCN Guidelines® are a statement of evidence and consensus of the authors regarding their views of currently accepted approaches to treatment. Any clinician seeking to apply or consult the NCCN Guidelines is expected to use independent medical judgment in the context of individual clinical circumstances to determine any patient's care or treatment. The National Comprehensive Cancer Network® (NCCN®) makes no representations or warranties of any kind regarding their content, use or application and disclaims any responsibility for their application or use in any way. The NCCN Guidelines are copyrighted by National Comprehensive Cancer Network®. All rights reserved. The NCCN Guidelines and the illustrations herein may not be reproduced in any form without the express written permission of NCCN. ©2021.
+
+Version 2.2021, 02/16/2021 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+---
+
+**Note:** This document does not contain specific information on:
+1. Drug names and dosages
+2. Treatment schedules
+3. Numbers and measurements
+4. Tables and structured data
+5. Patient characteristics
+6. Survival data and outcomes
+
+You would need to refer directly to the detailed sections of the guideline document for such specific information.
+
+--- Page 4 (Pixtral) ---
+Certainly! Here is the extracted text from the medical document page, with special attention to the specified elements:
+
+---
+
+Printed by Athanasios Kleontas on 4/3/2021 12:53:58 PM. For personal use only. Not approved for distribution. Copyright © 2021 National Comprehensive Cancer Network, Inc. All Rights Reserved.
+
+**National Comprehensive Cancer Network®**
+
+**NCCN Guidelines Version 2.2021**
+
+**Malignant Pleural Mesothelioma**
+
+*NCCN Guidelines Index*
+*Table of Contents*
+*Discussion*
+
+**Updates in Version 2.2021 of the NCCN Guidelines for Malignant Pleural Mesothelioma from Version 1.2021 include:**
+
+**MPM-A 1 of 2**
+* **Preferred first-line systemic therapy options**
+    - ▶ Nivolumab 360 mg every 3 weeks and ipilimumab 1 mg/kg every 6 weeks until disease progression, unacceptable toxicity, or up to 2 years in patients without disease progression
+    - ◀ category 2A changed to category 1
+
+**Updates in Version 1.2021 of the NCCN Guidelines for Malignant Pleural Mesothelioma from Version 2.2020 include:**
+
+**MPM-2**
+* **Surgical Evaluation**
+    - ▶ The following moved from Pretreatment Evaluation to Surgical Evaluation
+        - ◀ Chest MRI with contrast (optional)
+        - ▶ If suggested by imaging studies, consider VATS and/or laparoscopy if suspicion of contralateral or peritoneal disease
+
+**MPM-3**
+* **Adjuvant Treatment modified after Induction chemotherapy and pleurectomy/decortication:** Observation or Consider hemithoracic pleural IMRT
+* **Adjuvant Treatment modified after pleurectomy/decortication:** Chemotherapy followed by observation or and consider sequential hemithoracic pleural IMRT
+
+**MPM-A 1 of 2**
+* **Footnote d modified:** Nivolumab/ipilimumab is preferred for patients with biphasic or sarcomatoid histology and is also an option for patients with epithelioid histology.
+
+**MPM-D 1 of 3**
+* **General Principles; Bullet 7:** last sentence modified: Hemithoracic pleural intensity-modulated RT (IMRT) after P/D may be considered in centers with experience and expertise in these methods.
+
+**MPM-D 2 of 3**
+* **Bullet 2:** second to last sentence modified: The contralateral uninvolved mean lung dose should be kept as low as possible, preferably <8.5 Gy
+
+**MPM-D 3 of 3**
+* **Reference 9 added:** Shaikh F, Zauderer MG, von Reibnitz D, et al. Improved outcomes with modern lung-sparing trimodality therapy in patients with malignant pleural mesothelioma. J Thorac Oncol 2017;12:993–1000.
+
+Version 2.2021, 02/16/21 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+*UPDATES*
+
+--- 
+
+This text includes the drug names and dosages, treatment schedules, numbers and measurements, tables and structured data, patient characteristics, and survival data and outcomes as requested.
+
+--- Page 5 (Pixtral) ---
+Certainly! Here is the extracted text from the medical document with attention to the specified elements:
+
+---
+
+**NCCN Guidelines Version 2.2021**
+**Malignant Pleural Mesothelioma**
+
+**INITIAL EVALUATION**
+
+- Recurrent pleural effusion and/or pleural thickening
+  - Chest CT with contrast
+  - Thoracentesis for cytologic assessment
+  - Pleural biopsy (eg, thoracoscopic biopsy [preferred], Abrams needle, CT-guided core biopsy, open biopsy) (minimize number of ports)
+  - Soluble mesothelin-related peptide (optional)
+
+- Malignant pleural mesothelioma (MPM) confirmed
+  - Management by a multidisciplinary team with experience in MPM recommended
+
+- See Pretreatment Evaluation (MPM-2)
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+**Clinical Trials:** NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+---
+
+**Footer Information:**
+
+Version 2.2021, 02/16/21 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+Printed by Athanasios Kleontas on 4/3/2021 12:53:58 PM. For personal use only. Not approved for distribution. Copyright © 2021 National Comprehensive Cancer Network, Inc. All Rights Reserved.
+
+**Disclaimer:**
+
+^a^ There are no data to suggest that screening improves survival.
+
+---
+
+**Structured Data:**
+
+- **Drug names and dosages:** Not specified.
+- **Treatment schedules:** Not specified.
+- **Numbers and measurements:** 
+  - Version: 2.2021
+  - Date: 02/16/21
+- **Tables and structured data:** Not present.
+- **Patient characteristics:** Not specified.
+- **Survival data and outcomes:** Not specified.
+
+---
+
+This extraction includes all relevant text and formatting from the document.
+
+--- Page 6 (Pixtral) ---
+Here is the extracted text from the medical document page, with attention to the specified details:
+
+---
+
+**National Comprehensive Cancer Network (NCCN)**
+
+**NCCN Guidelines® Version 2.2021**
+
+**Malignant Pleural Mesothelioma**
+
+**Pathologic Diagnosis**
+
+- Malignant pleural mesothelioma
+  - Chest/abdominal CT with contrast
+
+**Pretreatment Evaluation**
+
+- Clinical stage I–IIIA and Epithelioid or Biphasic histology:
+  - PETs including DLCO
+  - PET/CT
+  - Mediastinoscopy or EBUS FNA of mediastinal lymph nodes
+  - Perfusion scanning (only if FEV1 <80%)
+  - Cardiac stress test
+  - Chest MRI with contrast (optional)
+  - If suggested by imaging studies, consider VATS and/or laparoscopy if suspicion of contralateral or peritoneal disease
+
+- Clinical stage IIIB or IV, Sarcomatoid, or Medically inoperable:
+  - PS 0–2:
+    - Consider observation or systemic therapy
+  - PS 3–4:
+    - Best supportive care
+
+**Clinical Assessment**
+
+- See Primary Treatment (MPM-3)
+
+**Surgical Evaluation**
+
+- Progression: Systemic therapy
+
+**Treatment**
+
+---
+
+**Footnotes:**
+
+a. Surgery should be considered for biphasic histology if the patient has early-stage disease.
+b. If N2 disease is identified, prognosis with surgery (and other therapy) is substantially diminished. Surgical resection should only be considered in the setting of a clinical trial or at a center with expertise in MPM.
+c. If PET/CT is to be done, recommend obtaining PET/CT before pleurodesis. Confirm diagnosis of MPM prior to pleurodesis. If MPM is suspected, consider evaluation by a multidisciplinary team with expertise in MPM.
+d. For further evaluation, possible chest, spinal, diaphragmatic, or vascular involvement based on CT imaging.
+e. Observation may be considered for patients who are asymptomatic with minimal burden of disease if systemic therapy is planned at the time of symptomatic or radiographic progression.
+f. See Principles of Systemic Therapy (MPM-A).
+g. See Principles of Supportive Care (MPM-B).
+
+---
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+
+Clinical Trials: NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+Version 2.2021, 02/16/21 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+---
+
+**Numbers and Measurements:**
+- FEV1 <80%
+
+**Patient Characteristics:**
+- PS 0–2
+- PS 3–4
+
+**Tables and Structured Data:**
+- Surgical Evaluation: PETs including DLCO, PET/CT, Mediastinoscopy or EBUS FNA of mediastinal lymph nodes, Perfusion scanning (only if FEV1 <80%), Cardiac stress test, Chest MRI with contrast (optional), VATS and/or laparoscopy if suspicion of contralateral or peritoneal disease
+- Clinical Assessment: See Primary Treatment (MPM-3)
+
+**Survival Data and Outcomes:**
+- Not explicitly mentioned in the provided document.
+
+**Drug Names and Dosages:**
+- Not explicitly mentioned in the provided document.
+
+**Treatment Schedules:**
+- Observation or systemic therapy for PS 0–2
+- Best supportive care for PS 3–4
+- Systemic therapy for progression
+
+--- Page 7 (Pixtral) ---
+Here is the extracted text from the medical document page with attention to the specified details:
+
+---
+
+**National Comprehensive Cancer Network (NCCN)**
+
+**NCCN Guidelines Version 2.2021**
+
+**Malignant Pleural Mesothelioma**
+
+---
+
+**CLINICAL STAGE**
+
+- Clinical stage I–IIIA and Epithelioid or Biphasic histologyb,c
+
+**PRIMARY TREATMENTh**
+
+- Induction chemotherapyg with pemetrexed and cisplatin (or carboplatin)
+
+- Chest CT with contrast + PET/CT for mediastinal assessment and CT or other evidence of advanced disease
+
+- Surgical explorationf
+
+**ADJUVANT TREATMENTf**
+
+- Resectable:
+  - Pleurectomy/decorticationi or Extrapleural pneumonectomyj
+    - Consider hemithoracic pleural IMRTk
+    - Hemithoracic RTk
+    - Progressiong,h
+  - Unresectable:
+    - Systemic therapyg
+
+- Chemotherapyg and consider sequential hemithoracic pleural IMRTk
+
+- Extrapleural pneumonectomyj
+  - Sequential chemotherapyg + Hemithoracic RTk
+  - Progressiong,h
+  - Unresectable:
+    - Systemic therapyg
+
+---
+
+**Footnotes:**
+
+b. Surgery should be considered for biphasic histology if the patient has early-stage disease.
+
+c. If N2 disease is identified, prognosis with surgery (and other therapy) is substantially diminished. Surgical resection should only be considered in the setting of a clinical trial or at a center with expertise in MPM.
+
+g. See Principles of Systemic Therapy (MPM-A).
+
+h. See Principles of Advanced Cancer (MPM-B).
+
+i. See Principles of Surgery (MPM-C).
+
+j. See NCCN Guidelines for Survivorship.
+
+k. See Principles of Radiation Therapy (MPM-D).
+
+---
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+
+Clinical Trials: NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+---
+
+**Version 2.2021, 02/16/2021 © 2021 National Comprehensive Cancer Network® (NCCN®).** All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+---
+
+The document provides a structured treatment plan for Malignant Pleural Mesothelioma, including primary and adjuvant treatments, with specific drug names (pemetrexed, cisplatin, carboplatin), treatment schedules, and clinical trial participation encouragement.
+
+--- Page 8 (Pixtral) ---
+Sure, here is the extracted text with attention to the specified details:
+
+---
+
+**NCCN Guidelines Version 2.2021**
+**Malignant Pleural Mesothelioma**
+
+**PRINCIPLES OF SYSTEMIC THERAPY**
+
+**FIRST-LINE SYSTEMIC THERAPY REGIMENS**
+**Preferred**
+- Pemetrexed 500 mg/m² day 1
+  Cisplatin 75 mg/m² day 1
+  Administered every 3 weeks (category 1)1
+- Pemetrexed 500 mg/m² day 1
+  Cisplatin 75 mg/m² day 1
+  Bevacizumab 15 mg/kg day 1
+  Administered every 3 weeks for 6 cycles followed by maintenance bevacizumab 15 mg/kg every 3 weeks until disease progression (category 1)2,6
+- Nivolumab 360 mg every 3 weeks and ipilimumab 1 mg/kg every 6 weeks until disease progression, unacceptable toxicity, or up to 2 years in patients without disease progression3,4,5 (category 1)
+
+**Other Recommended**
+- Pemetrexed 500 mg/m² day 1
+  Carboplatin AUC 5 day 17,8,9
+  ± Bevacizumab 15 mg/kg day 1
+  Administered every 3 weeks for 6 cycles
+  ± Maintenance bevacizumab 15 mg/kg (if bevacizumab given in combination with pemetrexed and carboplatin) every 3 weeks until disease progression6
+- Gemcitabine 1000–1250 mg/m² days 1, 8, and 15
+  Cisplatin 80–100 mg/m² day 1
+  Administered in 3- to 4-week cycles8,9
+- Pemetrexed 500 mg/m² every 3 weeks10
+- Vinorelbine 25–30 mg/m² weekly11
+
+**Useful in Certain Circumstances**
+- Gemcitabine 1000–1250 mg/m² days 1, 8, and 15
+  Cisplatin 80–100 mg/m² day 1
+  Administered in 3- to 4-week cycles8,9
+- Pemetrexed 500 mg/m² every 3 weeks10
+- Vinorelbine 25–30 mg/m² weekly11
+
+**SUBSEQUENT SYSTEMIC THERAPY**
+**Preferred**
+- Pemetrexed8 (if not administered as first-line) (category 1)12
+  Consider rechallenge if good sustained response at the time initial chemotherapy was interrupted13
+- Nivolumab ± ipilimumab14,15 (if not administered in first-line)
+- Pembrolizumab16,17
+
+**Other Recommended**
+- Vinorelbine8
+- Gemcitabine18-21
+
+**References on MPM-A (2 of 2)**
+
+1 Pemetrexed-based chemotherapy may also be used for malignant peritoneal mesothelioma, pericardial mesothelioma, and tunica vaginalis testis mesothelioma.22
+2 An FDA-approved biosimilar is an appropriate substitute for bevacizumab.
+3 The combination regimens of pemetrexed/cisplatin/bevacizumab, pemetrexed/carboplatin/bevacizumab, and nivolumab/ipilimumab are only for unresectable disease.
+4 Nivolumab/ipilimumab is preferred for patients with biphasic or sarcomatoid histology and is also an option for patients with epithelioid histology.
+5 Appropriate for patients not eligible for cisplatin.
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+Clinical Trials: NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+---
+
+This text includes the drug names, dosages, treatment schedules, numbers, measurements, and structured data as specified.
+
+--- Page 9 (Pixtral) ---
+Sure! Here is the extracted text with attention to the specified details:
+
+---
+
+**National Comprehensive Cancer Network (NCCN)**
+
+**NCCN Guidelines Version 2.2021 Malignant Pleural Mesothelioma**
+
+**PRINCIPLES OF SYSTEMIC THERAPY – REFERENCES**
+
+1. Vogelzang NJ, Rusthoven JJ, Symanowski J, et al. Phase III study of pemetrexed in combination with cisplatin versus cisplatin alone in patients with malignant pleural mesothelioma. J Clin Oncol 2003;21:2636-2644.
+
+2. Zalcman G, Mazieres J, Margery J, et al. Bevacizumab for newly diagnosed pleural mesothelioma in the Mesothelioma Avastin Cisplatin Pemetrexed Study (MAPS): a randomised, controlled, open-label, Phase 3 trial. Lancet 2016;387:1405-1414.
+
+3. Baas P, Scherpereel A, Nowak AK, et al. First-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma (CheckMate 743): a multicentre, randomised, open-label phase 3 trial. Lancet 2021;397:375-386.
+
+4. Castagneto B, Botta M, Aitini E, et al. Phase II study of pemetrexed in combination with carboplatin in patients with malignant pleural mesothelioma. Ann Oncol 2008;19:370-373.
+
+5. Ceresoli GL, Zucali PA, Favaretto AG, et al. Phase II study of pemetrexed plus carboplatin in malignant pleural mesothelioma. J Clin Oncol 2006;24:1443-1448.
+
+6. Santoro A, D Ball D, Esteban E, Steele J, et al. Pemetrexed plus cisplatin or pemetrexed plus carboplatin in chemotherapy-naive patients with malignant pleural mesothelioma. J Thorac Oncol 2008;3:756-763.
+
+7. Ceresoli GL, Zucali PA, Menchon M, et al. Phase II study of pemetrexed and carboplatin plus bevacizumab as first-line therapy in malignant pleural mesothelioma. Br J Cancer 2013;109:552-558.
+
+8. Nowak AK, Byrne MJ, Williamson R, et al. A multicentre phase II study of cisplatin and gemcitabine for malignant mesothelioma. Br J Cancer 2002;87:491-496.
+
+9. Van Haarst JM, Baas J, Manegold CH, et al. Multicentre phase II study of gemcitabine and cisplatin in malignant pleural mesothelioma. Br J Cancer 2002;86:342-345.
+
+10. Taylor P, Castagneto B, Dark G, et al. Single-agent pemetrexed for chemotherapy-naive and pretreated patients with malignant pleural mesothelioma: results of an International Expanded Access Program. J Thorac Oncol 2008;3:764-771.
+
+11. Huers MF, Stephens RJ, Fisher P, et al. Active symptom control with or without chemotherapy in the treatment of patients with malignant pleural mesothelioma (MS01): a multicentre randomised trial. Lancet 2008;371:1685-1694.
+
+12. Jassem J, Ramlau R, Santoro A, et al. Phase III trial of pemetrexed plus best supportive care compared with best supportive care in previously treated patients with advanced malignant pleural mesothelioma. J Clin Oncol 2008;26:1698-1704.
+
+13. Zucchi PA, Simonelli M, Michiotti G, et al. Second-line chemotherapy in malignant pleural mesothelioma: results of a retrospective multicenter survey. Lung Cancer 2012;75:360-367.
+
+14. Scherpereel A, Mazieres J, Greillier L, et al. Nivolumab or nivolumab plus ipilimumab in patients with relapsed malignant pleural mesothelioma (IFCT-1501 MAPS2): a multicentre, open-label, randomized, non-comparative, phase 2 trial. Lancet Oncol 2019;20:239-253.
+
+15. Diselhorst MJ, Quispel-Janssen J, Laezza F, et al. Ipilimumab and nivolumab in the treatment of recurrent malignant pleural mesothelioma (INITIATE): results of a prospective, single-arm, phase 2 trial. Lancet Respir Med 2019;7:260-270.
+
+16. Alley EW, Lopez J, Santoro A, et al. Clinical safety and study of pembrolizumab in patients with malignant pleural mesothelioma (KEYNOTE-028): results from a non-randomized, open-label, phase 1b trial. Lancet Oncol 2017;18:623-630.
+
+17. Metaxas Y, Rixviand G, Mauti L, et al. Pembrolizumab as palliative immunotherapy in malignant pleural mesothelioma. J Thorac Oncol 2016;13:1784-1791.
+
+18. Stebbing J, Powles T, McPherson K, et al. The efficacy and safety of weekly vinorelbine in relapsed malignant pleural mesothelioma. Lung Cancer 2009;63:94-97.
+
+19. Zauderer MG, Kass SL, Woo K, et al. Vinorelbine and gemcitabine as second- or third-line therapy for malignant pleural mesothelioma. Lung Cancer 2014;84:271-274.
+
+20. Manegold C, Symanowski J, Gatzemeier U, et al. Second-line (post-study) chemotherapy received by patients treated in the phase III trial of pemetrexed plus cisplatin versus cisplatin alone in malignant pleural mesothelioma. Ann Oncol 2008;19:823-827.
+
+21. van Meerbeeck JP, Bottomley G, De Ruysscher D, et al. A prospective, geographic phase III study of pemetrexed plus cisplatin in patients with malignant pleural mesothelioma. European Organization for Research and Treatment of Cancer Lung Cancer Cooperative Group. Cancer 1999;85:2577-2582.
+
+22. Carteni G, Manegold C, Garcia GM, et al. Malignant peritoneal mesothelioma: Results from the International Expanded Access Program using pemetrexed alone or in combination with a platinum agent. Lung Cancer 2009;64:211-218.
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+
+**Clinical Trials:** NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+---
+
+The document is Version 2.2021, 02/16/2021 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+**MPM-A 2 OF 2**
+
+--- Page 10 (Pixtral) ---
+Here is the extracted text from the medical document page:
+
+---
+
+Printed by Athanasios Kleontas on 4/3/2021 12:53:58 PM. For personal use only. Not approved for distribution. Copyright © 2021 National Comprehensive Cancer Network, Inc. All Rights Reserved.
+
+**NCCN Guidelines Version 2.2021**
+
+**Malignant Pleural Mesothelioma**
+
+[NCCN Logo] National Comprehensive Cancer Network®
+
+**NCCN Guidelines Index**
+**Table of Contents**
+**Discussion**
+
+**PRINCIPLES OF SUPPORTIVE CARE**
+
+- Pleural effusions: Talc pleurodesis or pleural catheter, if required for management of pleural effusion.¹ Drainage is preferred for candidates with potentially operable disease; drainage or pleurodesis are both options for patients with inoperable disease.
+
+- Smoking cessation counseling and intervention (http://www.smokefree.gov/). See the NCCN Guidelines for Lung Cancer Screening.
+
+- Pain management: See NCCN Guidelines for Adult Cancer Pain
+
+- Nausea/vomiting: See NCCN Guidelines for Antiemesis
+
+- Psychosocial distress: See NCCN Guidelines for Distress Management
+
+- See NCCN Guidelines for Palliative Care as indicated
+
+¹ If PET/CT is to be done, recommend obtaining PET/CT before pleurodesis. Confirm diagnosis of MPM prior to pleurodesis. If MPM is suspected, consider evaluation by a multidisciplinary team with expertise in MPM.
+
+**Note:** All recommendations are category 2A unless otherwise indicated.
+**Clinical Trials:** NCCN believes that the best management of any patient with cancer is in a clinical trial. Participation in clinical trials is especially encouraged.
+
+Version 2.2021 - 02/16/21 © 2021 National Comprehensive Cancer Network® (NCCN®). All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN.
+
+**MPM-B**
+
+---
+
+**Additional Notes:**
+- No drug names or dosages are mentioned.
+- No treatment schedules are specified.
+- Patient characteristics and survival data are not provided in this section.
+- There are no tables or structured data present.
