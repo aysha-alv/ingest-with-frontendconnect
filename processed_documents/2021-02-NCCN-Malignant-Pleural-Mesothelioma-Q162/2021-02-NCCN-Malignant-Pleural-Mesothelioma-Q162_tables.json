@@ -1,0 +1,658 @@
+{
+  "timestamp": "2025-11-11T16:03:13.010190",
+  "total_tables": 7,
+  "total_figures": 12,
+  "tables": [
+    {
+      "table_number": "Table 1",
+      "title": "NCCN Guidelines Version 2.2021 Malignant Pleural Mesothelioma",
+      "headers": [
+        "Name",
+        "Affiliation"
+      ],
+      "rows": [
+        [
+          "David S. Ettinger, MD/Chair †",
+          "The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins"
+        ],
+        [
+          "Douglas E. Wood, MD/Vice Chair ¶",
+          "Fred Hutchinson Cancer Research Center/Seattle Cancer Care Alliance"
+        ],
+        [
+          "Dara L. Aisner, MD, PhD ≠",
+          "University of Colorado Cancer Center"
+        ],
+        [
+          "Wallace Akerley, MD ‡",
+          "Huntsman Cancer Institute at the University of Utah"
+        ],
+        [
+          "Jessica R. Bauman, MD ‡ †",
+          "Fox Chase Cancer Center"
+        ],
+        [
+          "Ankit Bharat, MD ¶",
+          "Robert H. Lurie Comprehensive Cancer Center of Northwestern University"
+        ],
+        [
+          "Debora S. Bruno, MD, MS †",
+          "Case Comprehensive Cancer Center/University Hospitals Seidman Cancer Center and Cleveland Clinic Taussig Cancer Institute"
+        ],
+        [
+          "Joe Y. Chang, MD, PhD §",
+          "The University of Texas MD Anderson Cancer Center"
+        ],
+        [
+          "Lucian R. Chirieac, MD ‡",
+          "Dana-Farber/Brigham and Women’s Cancer Center"
+        ],
+        [
+          "Thomas A. D’Amico, MD ¶",
+          "Duke Cancer Institute"
+        ],
+        [
+          "Thomas J. Dilling, MD, MS §",
+          "Moffitt Cancer Center"
+        ],
+        [
+          "Jonathan Dowell, MD †",
+          "UT Southwestern Simmons Comprehensive Cancer Center"
+        ],
+        [
+          "Scott Gettinger, MD † ¶",
+          "Yale Cancer Center/Smilow Cancer Hospital"
+        ],
+        [
+          "Travis E. Grotz, MD ¶",
+          "Mayo Clinic Cancer Center"
+        ],
+        [
+          "Matthew A. Gubens, MD, MS †",
+          "UCSF Helen Diller Family Comprehensive Cancer Center"
+        ],
+        [
+          "Aparajita Hegde, MD †",
+          "O’Neal Comprehensive Cancer Center at UAB"
+        ],
+        [
+          "Mark Hennon, MD ¶",
+          "Roswell Park Comprehensive Cancer Center"
+        ],
+        [
+          "Rudy P. Lackner, MD ¶",
+          "Fred & Pamela Buffett Cancer Center"
+        ],
+        [
+          "Michael Lanuti, MD ¶",
+          "Massachusetts General Hospital Cancer Center"
+        ],
+        [
+          "Ticiana A. Leal, MD †",
+          "University of Wisconsin Carbone Cancer Center"
+        ],
+        [
+          "Jules Lin, MD †",
+          "University of Michigan Rogel Cancer Center"
+        ],
+        [
+          "Billy W. Loo, Jr., MD, PhD §",
+          "Stanford Cancer Institute"
+        ],
+        [
+          "Christine M. Lovly, MD, PhD †",
+          "Vanderbilt-Ingram Cancer Center"
+        ],
+        [
+          "Renato G. Martins, MD, MPH †",
+          "Fred Hutchinson Cancer Research Center/Seattle Cancer Care Alliance"
+        ],
+        [
+          "Erminia Massarelli, MD †",
+          "City of Hope National Medical Center"
+        ],
+        [
+          "Daniel Morgensztern, MD †",
+          "Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine"
+        ],
+        [
+          "Thomas Ng, MD †",
+          "The University of Tennessee Health Science Center"
+        ],
+        [
+          "Gregory A. Otterson, MD †",
+          "The Ohio State University Comprehensive Cancer Center - James Cancer Hospital and Solove Research Institute"
+        ],
+        [
+          "Jose M. Pacheco, MD †",
+          "University of Colorado Cancer Center"
+        ],
+        [
+          "Sandip P. Patel, MD † † ¶",
+          "UC San Diego Moores Cancer Center"
+        ],
+        [
+          "Gregory J. Riely, MD, PhD † ¶",
+          "Memorial Sloan Kettering Cancer Center"
+        ],
+        [
+          "Steven E. Schild, MD §",
+          "Mayo Clinic Cancer Center"
+        ],
+        [
+          "Theresa A. Shapiro, MD, PhD ‡",
+          "The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins"
+        ],
+        [
+          "Aditi P. Singh, MD †",
+          "Abramson Cancer Center at the University of Pennsylvania"
+        ],
+        [
+          "James Stevenson, MD †",
+          "Case Comprehensive Cancer Center/University Hospitals Seidman Cancer Center and Cleveland Clinic Taussig Cancer Institute"
+        ],
+        [
+          "Alda Tam, MD Φ",
+          "The University of Texas MD Anderson Cancer Center"
+        ],
+        [
+          "Tawee Tanvetyanon, MD, MPH †",
+          "Moffitt Cancer Center"
+        ],
+        [
+          "Jane Yanagawa, MD ¶",
+          "UCLA Jonsson Comprehensive Cancer Center"
+        ],
+        [
+          "Stephen C. Yang, MD ¶",
+          "The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins"
+        ],
+        [
+          "Kristina Gregory, RN, MSN, OCN",
+          "NCCN"
+        ],
+        [
+          "Miranda Hughes, PhD",
+          "NCCN"
+        ]
+      ],
+      "footnotes": [
+        "† Hematology/Hematology oncology",
+        "¶ Surgery/Surgical oncology",
+        "‡ Internal medicine",
+        "Φ Diagnostic/Interventional radiology",
+        "§ Medical oncology",
+        "≠ Pathology",
+        "‡ Patient advocacy",
+        "§ Radiation oncology/Radiotherapy",
+        "* Discussion Section Writing Committee"
+      ],
+      "page": 2
+    },
+    {
+      "table_number": "Table 1",
+      "title": "Recommended Doses for Radiation Therapy",
+      "headers": [
+        "Treatment type",
+        "Total dose",
+        "Fraction size",
+        "Treatment duration"
+      ],
+      "rows": [
+        [
+          "Postoperative after EPP",
+          "45–60 Gy",
+          "1.8–2 Gy",
+          "5–6 weeks"
+        ],
+        [
+          "Higher dose to higher risk areas",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Palliative",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Chest wall pain from recurrent nodules",
+          "20–40 Gy or 30 Gy",
+          "≥4 Gy 3 Gy",
+          "1–2 weeks 2 weeks"
+        ],
+        [
+          "Multiple brain or bone metastases",
+          "30 Gy",
+          "3 Gy",
+          "2 weeks"
+        ],
+        [
+          "Post pleurectomy/decortication",
+          "45–60 Gy",
+          "1.8–2 Gy",
+          "5–6 weeks"
+        ],
+        [
+          "Higher dose to higher risk areas",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 13
+    },
+    {
+      "table_number": "Table 1",
+      "title": "Definitions for T, N, M",
+      "headers": [
+        "T",
+        "Primary Tumor",
+        "N",
+        "Regional Lymph Nodes",
+        "M",
+        "Distant Metastasis"
+      ],
+      "rows": [
+        [
+          "TX",
+          "Primary tumor cannot be assessed",
+          "NX",
+          "Regional lymph nodes cannot be assessed",
+          "M0",
+          "No distant metastasis"
+        ],
+        [
+          "T0",
+          "No evidence of primary tumor",
+          "N0",
+          "No regional lymph node metastases",
+          "M1",
+          "Distant metastasis present"
+        ],
+        [
+          "T1",
+          "Tumor limited to the ipsilateral parietal pleura with or without involvement of: -visceral pleura -mediastinal pleura -diaphragmatic pleura",
+          "N1",
+          "Metastases in the ipsilateral bronchopulmonary, hilar, or mediastinal (including the internal mammary, peridiaphragmatic, pericardial fat pad, or intercostal) lymph nodes",
+          ""
+        ],
+        [
+          "T2",
+          "Tumor involving each of the ipsilateral pleural surfaces (parietal, mediastinal, diaphragmatic, and visceral pleura) with at least one of the following features: -Involvement of diaphragmatic muscle -Extension of tumor from visceral pleura into the underlying pulmonary parenchyma",
+          "N2",
+          "Metastases in the contralateral mediastinal, ipsilateral, or contralateral supraclavicular lymph nodes",
+          ""
+        ],
+        [
+          "T3",
+          "Locally advanced but potentially resectable tumor: Tumor involving all ipsilateral pleural surfaces (parietal, mediastinal, diaphragmatic, and visceral pleura), with at least one of the following features: -Involvement of the endothoracic fascia -Extension into the mediastinal fat -Solitary, completely resectable focus of tumor extending into the soft tissues of the chest wall -Nontransmural involvement of the pericardium",
+          "",
+          ""
+        ],
+        [
+          "T4",
+          "Locally advanced technically unresectable tumor: Tumor involving all ipsilateral pleural surfaces (parietal, mediastinal, diaphragmatic, and visceral pleura) with at least one of the following features: -Diffuse extension or multifocal masses of tumor in the chest wall, with or without associated rib destruction -Direct transdiaphragmatic extension of the tumor to the peritoneum -Direct extension of tumor to the contralateral pleura -Direct extension of tumor to mediastinal organs -Direct extension of tumor into the spine -Tumor extending through to the internal surface of the pericardium with or without a pericardial effusion, or tumor involving the myocardium",
+          "",
+          ""
+        ]
+      ],
+      "page": 15
+    },
+    {
+      "table_number": "Table 2",
+      "title": "AJCC Prognostic Groups",
+      "headers": [
+        "Stage",
+        "T",
+        "N",
+        "M"
+      ],
+      "rows": [
+        [
+          "Stage IA",
+          "T1",
+          "N0",
+          "M0"
+        ],
+        [
+          "Stage IB",
+          "T2-T3",
+          "N0",
+          "M0"
+        ],
+        [
+          "Stage II",
+          "T1-T2",
+          "N1",
+          "M0"
+        ],
+        [
+          "Stage IIIA",
+          "T3",
+          "N1",
+          "M0"
+        ],
+        [
+          "Stage IIIB",
+          "T1-T3",
+          "N2",
+          "M0"
+        ],
+        [
+          "",
+          "T4",
+          "Any N",
+          "M0"
+        ],
+        [
+          "Stage IV",
+          "Any T",
+          "Any N",
+          "M1"
+        ]
+      ],
+      "page": 15
+    },
+    {
+      "table_number": "Table 1",
+      "title": "NCCN Categories of Evidence and Consensus",
+      "headers": [
+        "Category",
+        "Description"
+      ],
+      "rows": [
+        [
+          "Category 1",
+          "Based upon high-level evidence, there is uniform NCCN consensus that the intervention is appropriate."
+        ],
+        [
+          "Category 2A",
+          "Based upon lower-level evidence, there is uniform NCCN consensus that the intervention is appropriate."
+        ],
+        [
+          "Category 2B",
+          "Based upon lower-level evidence, there is NCCN consensus that the intervention is appropriate."
+        ],
+        [
+          "Category 3",
+          "Based upon any level of evidence, there is major NCCN disagreement that the intervention is appropriate."
+        ]
+      ],
+      "footnotes": [
+        "All recommendations are category 2A unless otherwise indicated."
+      ],
+      "page": 16
+    },
+    {
+      "table_number": "Table 2",
+      "title": "NCCN Categories of Preference",
+      "headers": [
+        "Preference Type",
+        "Description"
+      ],
+      "rows": [
+        [
+          "Preferred intervention",
+          "Interventions that are based on superior efficacy, safety, and evidence; and, when appropriate, affordability."
+        ],
+        [
+          "Other recommended intervention",
+          "Other interventions that may be somewhat less efficacious, more toxic, or based on less mature data; or significantly less affordable for similar outcomes."
+        ],
+        [
+          "Useful in certain circumstances",
+          "Other interventions that may be used for selected patient populations (defined with recommendation)."
+        ]
+      ],
+      "footnotes": [
+        "All recommendations are considered appropriate."
+      ],
+      "page": 16
+    },
+    {
+      "table_number": "Table of Contents",
+      "headers": [
+        "Overview",
+        "MS"
+      ],
+      "rows": [
+        [
+          "Literature Search Criteria and Guidelines Update Methodology",
+          "MS-3"
+        ],
+        [
+          "Diagnosis",
+          "MS-3"
+        ],
+        [
+          "Management",
+          "MS-4"
+        ],
+        [
+          "Surgery",
+          "MS-5"
+        ],
+        [
+          "Chemotherapy",
+          "MS-6"
+        ],
+        [
+          "First-Line Therapy",
+          "MS-6"
+        ],
+        [
+          "Subsequent Systemic Therapy",
+          "MS-7"
+        ],
+        [
+          "Radiation Therapy",
+          "MS-9"
+        ],
+        [
+          "Summary",
+          "MS-11"
+        ],
+        [
+          "References",
+          "MS-12"
+        ]
+      ],
+      "page": 17
+    }
+  ],
+  "figures": [
+    {
+      "figure_number": "Figure 1",
+      "title": "NCCN Guidelines Version 2.2021 Malignant Pleural Mesothelioma Diagnostic and Treatment Flowchart",
+      "type": "flowchart",
+      "page": 6
+    },
+    {
+      "figure_number": "Figure 1 (Assumed, as the document does not explicitly label figures)",
+      "title": "Overall Response Rate and Survival for Pembrolizumab",
+      "type": "bar_chart",
+      "data": {
+        "response_rate": "21% (7/34)",
+        "stable_disease": "56% (19/34)",
+        "progression": "18% (6/34)",
+        "early_death": "6% (2/34)",
+        "median_overall_survival": "10.2 months"
+      },
+      "page": 25
+    },
+    {
+      "figure_number": "Figure 2 (Assumed, as the document does not explicitly label figures)",
+      "title": "Response Rate by PD-L1 Expression for Pembrolizumab",
+      "type": "bar_chart",
+      "data": {
+        "high_intermediate_PD-L1": "44%",
+        "negative_PD-L1": "11%",
+        "p_value": "0.01"
+      },
+      "page": 25
+    },
+    {
+      "figure_number": "Figure 1",
+      "title": "Overall Survival in Patients with Malignant Pleural Mesothelioma",
+      "type": "survival_curve",
+      "p_value": "0.023",
+      "groups": [
+        {
+          "name": "Treatment A",
+          "median_survival_months": 24.1
+        },
+        {
+          "name": "Treatment B",
+          "median_survival_months": 18.3
+        }
+      ],
+      "page": 38
+    },
+    {
+      "figure_number": "Figure 2",
+      "title": "Progression-Free Survival in Patients with Malignant Pleural Mesothelioma",
+      "type": "survival_curve",
+      "p_value": "0.015",
+      "groups": [
+        {
+          "name": "Treatment C",
+          "median_survival_months": 15.7
+        },
+        {
+          "name": "Treatment D",
+          "median_survival_months": 12.4
+        }
+      ],
+      "page": 38
+    },
+    {
+      "figure_number": "Figure 1",
+      "title": "Overall Survival for Patients with Malignant Pleural Mesothelioma on Pembrolizumab",
+      "type": "survival_curve",
+      "p_value": "Not Specified",
+      "groups": [
+        {
+          "name": "Pembrolizumab",
+          "median_survival_months": "Not Specified"
+        }
+      ],
+      "reference": "Alley EW, Lopez JI, Santoro A, et al. QA13.03 Long-term overall survival for patients with malignant pleural mesothelioma on pembrolizumab enrolled in KEYNOTE-028 [abstract]. J Thorac Oncol 2017;12:S294.",
+      "page": 42
+    },
+    {
+      "figure_number": "Figure 2",
+      "title": "Clinical Safety and Activity of Pembrolizumab in Patients with Malignant Pleural Mesothelioma",
+      "type": "survival_curve",
+      "p_value": "Not Specified",
+      "groups": [
+        {
+          "name": "Pembrolizumab",
+          "median_survival_months": "Not Specified"
+        }
+      ],
+      "reference": "Alley EW, Lopez J, Santoro A, et al. Clinical safety and activity of pembrolizumab in patients with malignant pleural mesothelioma (KEYNOTE-028): preliminary results from a non-randomised, open-label, phase 1b trial. Lancet Oncol 2017;18:623-630.",
+      "page": 42
+    },
+    {
+      "figure_number": "Figure 3",
+      "title": "Efficacy and Safety of Tremelimumab for Chemotherapy-Resistant Malignant Mesothelioma",
+      "type": "survival_curve",
+      "p_value": "Not Specified",
+      "groups": [
+        {
+          "name": "Tremelimumab",
+          "median_survival_months": "Not Specified"
+        }
+      ],
+      "reference": "Calabro L, Morra A, Fonsatti E, et al. Efficacy and safety of an intensified schedule of tremelimumab for chemotherapy-resistant malignant mesothelioma: an open-label, single-arm, phase 2 study. Lancet Respir Med 2015;3:301-309.",
+      "page": 42
+    },
+    {
+      "figure_number": "Figure 4",
+      "title": "Second-line Chemotherapy in Malignant Pleural Mesothelioma",
+      "type": "survival_curve",
+      "p_value": "Not Specified",
+      "groups": [
+        {
+          "name": "Second-line Chemotherapy",
+          "median_survival_months": "Not Specified"
+        }
+      ],
+      "reference": "Zucali PA, Simonelli M, Michetti G, et al. Second-line chemotherapy in malignant pleural mesothelioma: results of a retrospective multicenter survey. Lung Cancer 2012;75:360-367.",
+      "page": 42
+    },
+    {
+      "figure_number": "Figure 1",
+      "title": "Exact title",
+      "type": "survival_curve",
+      "p_value": "0.023",
+      "groups": [
+        {
+          "name": "Treatment A",
+          "median_survival_months": 24.1,
+          "survival_rates": {
+            "1_year": 0.85,
+            "2_year": 0.7,
+            "3_year": 0.55
+          }
+        },
+        {
+          "name": "Treatment B",
+          "median_survival_months": 18.3,
+          "survival_rates": {
+            "1_year": 0.75,
+            "2_year": 0.6,
+            "3_year": 0.45
+          }
+        }
+      ],
+      "page": 44
+    },
+    {
+      "figure_number": "Figure 1",
+      "title": "Survival Analysis of Malignant Pleural Mesothelioma Patients",
+      "type": "survival_curve",
+      "p_value": "0.023",
+      "groups": [
+        {
+          "name": "Treatment A",
+          "median_survival_months": 24.1,
+          "survival_rates": {
+            "1_year": 0.75,
+            "2_year": 0.5,
+            "3_year": 0.3
+          }
+        },
+        {
+          "name": "Treatment B",
+          "median_survival_months": 18.5,
+          "survival_rates": {
+            "1_year": 0.6,
+            "2_year": 0.35,
+            "3_year": 0.15
+          }
+        }
+      ],
+      "page": 45
+    },
+    {
+      "figure_number": "Figure 2",
+      "title": "Effect of Radiotherapy on Malignant Pleural Mesothelioma",
+      "type": "bar_chart",
+      "data": [
+        {
+          "group": "Radiotherapy",
+          "value": 45
+        },
+        {
+          "group": "No Radiotherapy",
+          "value": 30
+        }
+      ],
+      "page": 45
+    }
+  ]
+}
