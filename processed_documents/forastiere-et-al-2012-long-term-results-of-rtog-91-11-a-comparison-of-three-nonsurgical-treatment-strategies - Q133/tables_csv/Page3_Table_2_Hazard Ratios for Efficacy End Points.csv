@@ -1,0 +1,33 @@
+# Hazard Ratios for Efficacy End Points
+End Point,Hazard Ratio,95% CI,P
+Laryngectomy-free survival,,,
+RT + concomitant v RT + induction,1.06,0.83 to 1.34,.68
+RT alone v RT + induction,1.33,1.06 to 1.69,.02
+RT + concomitant v RT alone,0.78,0.61 to 0.98,.03
+Laryngeal preservation,,,
+RT + concomitant v RT + induction,0.59,0.37 to 0.89,.005
+RT alone v RT + induction,1.26,0.88 to 1.82,.36
+RT + concomitant v RT alone,0.46,0.30 to 0.71,< .001
+Local control,,,
+RT + concomitant v RT + induction,0.66,0.47 to 0.93,.006
+RT alone v RT + induction,1.18,0.87 to 1.60,.50
+RT + concomitant v RT alone,0.57,0.40 to 0.80,< .001
+Locoregional control,,,
+RT + concomitant v RT + induction,0.66,0.48 to 0.92,.0037
+RT alone v RT + induction,1.13,0.84 to 1.52,.72
+RT + concomitant v RT alone,0.59,0.43 to 0.82,.0015
+Cancer control,,,
+RT + concomitant v RT + induction,1.11,0.66 to 1.86,.88
+RT alone v RT + induction,1.59,0.99 to 2.58,.06
+RT + concomitant v RT alone,0.69,0.43 to 1.11,.08
+Disease-free survival,,,
+RT + concomitant v RT + induction,0.68,0.76 to 1.24,.89
+RT alone v RT + induction,1.26,1.00 to 1.58,.95
+RT + concomitant v RT alone,0.78,0.62 to 0.98,.04
+Overall survival,,,
+RT + concomitant v RT + induction,1.25,0.98 to 1.61,.08
+RT alone v RT + induction,1.15,0.89 to 1.47,.29
+RT + concomitant v RT alone,1.08,0.85 to 1.39,.53
+
+"# Abbreviation: RT, radiation therapy."
+# Hazard ratio listed/hazard for first treatment listed/hazard for second treatment listed.

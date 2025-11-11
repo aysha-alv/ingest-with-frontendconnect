@@ -1,0 +1,50 @@
+{
+  "total_documents": 2,
+  "processed": 2,
+  "skipped": 0,
+  "failed": 0,
+  "documents": [
+    {
+      "name": "2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162",
+      "status": "success",
+      "output_dir": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162",
+      "files": {
+        "structured_content": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_structured_content.json",
+        "pixtral_content": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_pixtral_content.txt",
+        "document_index": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_document_index.json",
+        "tables_json": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_tables.json",
+        "tables_csv": [
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page2_Table_1_NCCN Guidelines Version 22021 Malignant Pleural Me.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page13_Table_1_Recommended Doses for Radiation Therapy.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page15_Table_1_Definitions for T N M.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page15_Table_2_AJCC Prognostic Groups.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page16_Table_1_NCCN Categories of Evidence and Consensus.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page16_Table_2_NCCN Categories of Preference.csv",
+          "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/tables_csv/Page17_Table_of_Contents_Untitled.csv"
+        ],
+        "table_dictionaries": "processed_documents/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_table_dictionaries.json",
+        "processed_content_cache": "cache/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_processed_content.json",
+        "summary_report": "cache/2021-02-NCCN-Malignant-Pleural-Mesothelioma-Q162_processed_content.json"
+      }
+    },
+    {
+      "name": "forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133",
+      "status": "success",
+      "output_dir": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133",
+      "files": {
+        "structured_content": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_structured_content.json",
+        "pixtral_content": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_pixtral_content.txt",
+        "document_index": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_document_index.json",
+        "tables_json": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_tables.json",
+        "tables_csv": [
+          "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/tables_csv/Page2_Table_1_The 5- and 10-Year Estimates of Efficacy End Point.csv",
+          "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/tables_csv/Page3_Table_2_Hazard Ratios for Efficacy End Points.csv",
+          "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/tables_csv/Page6_Table_3_Cause of Death.csv"
+        ],
+        "table_dictionaries": "processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_table_dictionaries.json",
+        "processed_content_cache": "cache/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_processed_content.json",
+        "summary_report": "cache/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_processed_content.json"
+      }
+    }
+  ]
+}

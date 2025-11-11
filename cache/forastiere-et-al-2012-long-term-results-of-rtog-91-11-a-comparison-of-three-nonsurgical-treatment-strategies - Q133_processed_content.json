@@ -1,0 +1,122 @@
+
+======================================================================
+DOCUMENT PROCESSING SUMMARY
+======================================================================
+
+Document: forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133
+Processed: 2025-11-11 16:10:03
+Output Directory: processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133
+
+======================================================================
+EXTRACTION STATISTICS
+======================================================================
+
+Structured Content (Mistral OCR):
+  - Sections extracted: 22
+  - Total characters: 20545
+
+Detailed Content (Pixtral):
+  - Pages processed: 8
+  - Total characters: 46160
+
+Document Index:
+  - Total paragraphs: 225
+  - Total sentences: 526
+
+Tables & Figures:
+  - Tables extracted: 3
+  - Figures extracted: 12
+
+======================================================================
+GENERATED FILES
+======================================================================
+
+
+structured_content:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_structured_content.json
+
+pixtral_content:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_pixtral_content.txt
+
+document_index:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_document_index.json
+
+tables_json:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_tables.json
+
+tables_csv:
+  - Page2_Table_1_The 5- and 10-Year Estimates of Efficacy End Point.csv
+  - Page3_Table_2_Hazard Ratios for Efficacy End Points.csv
+  - Page6_Table_3_Cause of Death.csv
+
+table_dictionaries:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_table_dictionaries.json
+
+processed_content_cache:
+  - forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133_processed_content.json
+
+======================================================================
+TABLES EXTRACTED
+======================================================================
+
+1. The 5- and 10-Year Estimates of Efficacy End Points
+   Page: 2, Size: 19 rows × 7 columns
+
+2. Hazard Ratios for Efficacy End Points
+   Page: 3, Size: 28 rows × 4 columns
+
+3. Cause of Death
+   Page: 6, Size: 7 rows × 4 columns
+
+
+======================================================================
+FIGURES EXTRACTED
+======================================================================
+
+1. CONSORT diagram
+   Page: 2, Type: flowchart
+
+2. Enrollment and treatment allocation timeline
+   Page: 3, Type: survival_curve
+
+3. Laryngeal preservation
+   Page: 4, Type: survival_curve
+
+4. Laryngectomy-free survival
+   Page: 4, Type: survival_curve
+
+5. Overall survival
+   Page: 4, Type: survival_curve
+
+6. Locoregional control
+   Page: 4, Type: survival_curve
+
+7. Untitled
+   Page: 5, Type: survival_curve
+
+8. Untitled
+   Page: 5, Type: survival_curve
+
+9. Untitled
+   Page: 5, Type: survival_curve
+
+10. Untitled
+   Page: 5, Type: survival_curve
+
+11. Survival limited to (A) deaths from study cancer
+   Page: 6, Type: survival_curve
+
+12. Survival limited to (B) deaths not caused by study cancer
+   Page: 6, Type: survival_curve
+
+
+======================================================================
+NEXT STEPS
+======================================================================
+
+1. Review CSV tables in: processed_documents/forastiere-et-al-2012-long-term-results-of-rtog-91-11-a-comparison-of-three-nonsurgical-treatment-strategies - Q133/tables_csv/
+2. Use processed_content.json for RAG/extraction
+3. Query table_dictionaries.json for structured data
+4. Check SUMMARY.txt for overview
+
+======================================================================

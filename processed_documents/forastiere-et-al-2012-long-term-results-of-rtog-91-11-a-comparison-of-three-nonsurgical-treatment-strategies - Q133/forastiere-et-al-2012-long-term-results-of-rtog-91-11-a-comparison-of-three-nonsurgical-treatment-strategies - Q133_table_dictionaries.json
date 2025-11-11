@@ -1,0 +1,194 @@
+{
+  "tables_as_dicts": {
+    "Table_1": {
+      "metadata": {
+        "title": "The 5- and 10-Year Estimates of Efficacy End Points",
+        "page": 2,
+        "table_number": "Table 1"
+      },
+      "headers": [
+        "End Point",
+        "RT + Induction Chemotherapy",
+        "",
+        "RT + Concomitant Chemotherapy",
+        "",
+        "RT Alone",
+        ""
+      ],
+      "data": {
+        "": {
+          "RT + Induction Chemotherapy": "Estimate (%)",
+          "": "95% CI (%)"
+        },
+        "Laryngectomy-free survival": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        },
+        "5 years": {
+          "RT + Induction Chemotherapy": "57.7",
+          "": "50.4 to 65.0"
+        },
+        "10 years": {
+          "RT + Induction Chemotherapy": "20.4",
+          "": "14.0 to 29.7"
+        },
+        "Larynx preservation": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        },
+        "Locoregional control": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        },
+        "Disease control": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        },
+        "Disease-free survival": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        },
+        "Overall survival": {
+          "RT + Induction Chemotherapy": "",
+          "": ""
+        }
+      },
+      "footnotes": [
+        "Abbreviation: RT, radiation therapy."
+      ]
+    },
+    "Table_2": {
+      "metadata": {
+        "title": "Hazard Ratios for Efficacy End Points",
+        "page": 3,
+        "table_number": "Table 2"
+      },
+      "headers": [
+        "End Point",
+        "Hazard Ratio",
+        "95% CI",
+        "P"
+      ],
+      "data": {
+        "Laryngectomy-free survival": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "RT + concomitant v RT + induction": {
+          "Hazard Ratio": "1.25",
+          "95% CI": "0.98 to 1.61",
+          "P": ".08"
+        },
+        "RT alone v RT + induction": {
+          "Hazard Ratio": "1.15",
+          "95% CI": "0.89 to 1.47",
+          "P": ".29"
+        },
+        "RT + concomitant v RT alone": {
+          "Hazard Ratio": "1.08",
+          "95% CI": "0.85 to 1.39",
+          "P": ".53"
+        },
+        "Laryngeal preservation": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "Local control": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "Locoregional control": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "Cancer control": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "Disease-free survival": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        },
+        "Overall survival": {
+          "Hazard Ratio": "",
+          "95% CI": "",
+          "P": ""
+        }
+      },
+      "footnotes": [
+        "Abbreviation: RT, radiation therapy.",
+        "Hazard ratio listed/hazard for first treatment listed/hazard for second treatment listed."
+      ]
+    },
+    "Table_3": {
+      "metadata": {
+        "title": "Cause of Death",
+        "page": 6,
+        "table_number": "Table 3"
+      },
+      "headers": [
+        "Cause of Death",
+        "RT + Induction Chemotherapy",
+        "RT + Concomitant Chemotherapy",
+        "RT Alone"
+      ],
+      "data": {
+        "Cancer under study": {
+          "RT + Induction Chemotherapy": "45",
+          "RT + Concomitant Chemotherapy": "37.5",
+          "RT Alone": "38"
+        },
+        "Second malignancy": {
+          "RT + Induction Chemotherapy": "15",
+          "RT + Concomitant Chemotherapy": "12.5",
+          "RT Alone": "18"
+        },
+        "Complications of study treatment": {
+          "RT + Induction Chemotherapy": "9",
+          "RT + Concomitant Chemotherapy": "7.5",
+          "RT Alone": "9"
+        },
+        "Complications of other treatment": {
+          "RT + Induction Chemotherapy": "3",
+          "RT + Concomitant Chemotherapy": "2.5",
+          "RT Alone": "2"
+        },
+        "Unknown cancer or treatment": {
+          "RT + Induction Chemotherapy": "25",
+          "RT + Concomitant Chemotherapy": "20.8",
+          "RT Alone": "40"
+        },
+        "Unknown/not reported": {
+          "RT + Induction Chemotherapy": "23",
+          "RT + Concomitant Chemotherapy": "19.2",
+          "RT Alone": "23"
+        },
+        "Total deaths": {
+          "RT + Induction Chemotherapy": "120",
+          "RT + Concomitant Chemotherapy": "100",
+          "RT Alone": "130"
+        }
+      },
+      "footnotes": [
+        "Abbreviation: RT, radiation therapy."
+      ]
+    }
+  },
+  "queryable_index": {
+    "patient_characteristics": [],
+    "outcomes": [],
+    "adverse_events": [],
+    "dosage": [],
+    "other": [
+      "Table_1",
+      "Table_2",
+      "Table_3"
+    ]
+  }
+}
