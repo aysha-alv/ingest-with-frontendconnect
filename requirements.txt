@@ -12,5 +12,25 @@ google-cloud-storage>=2.10.0
 # Configuration
 python-dotenv>=1.0.0
 
+# Vector Database (Production-ready)
+qdrant-client>=1.7.0
+# Alternative: weaviate-client>=4.0.0
+
+# Embeddings (PubMedBERT for medical domain)
+transformers>=4.35.0
+torch>=2.1.0
+sentence-transformers>=2.2.0
+
+# Graph Database
+neo4j>=5.0.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
 # Optional but recommended
 pandas>=2.0.0  # For CSV analysis (uncomment if needed)
+
+# RAG Pipeline (Groq for faster/cheaper LLM)
+groq>=0.4.0

@@ -51,7 +51,7 @@ class CompleteDocumentProcessor:
         
         self.mistral_client = Mistral(api_key=mistral_api_key)
         self.mistral_model = os.getenv('MISTRAL_MODEL', 'pixtral-large-latest')
-        
+        self.mistral_ocr_model = os.getenv('MISTRAL_OCR_MODEL', 'mistral-ocr-latest') #####todo update to the correct model
         self.pdf_path = pdf_path
         self.doc_name = Path(pdf_path).stem
         self.timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
