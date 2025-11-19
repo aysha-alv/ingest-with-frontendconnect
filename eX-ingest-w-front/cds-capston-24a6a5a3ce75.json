@@ -1,13 +1,1 @@
-{
-  "type": "service_account",
-  "project_id": "cds-capston",
-  "private_key_id": "24a6a5a3ce75a222dd975367a348b84c75369154",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDDkJleyetEN47m\nRqanTvl43ze8OWB2xQw0dlHr920n8A2QeK46+wG4RFNW8nyLuJulelKFvB9n7eSm\nf63Qms/HMT7ZLelKP3Sd0qnTCYaIMQYn/cNrZIdbG9Xt9npIf8Fy7+tidW5b6tDc\n/ZOflf0+Wb/Cakwdq0nm965/okNyC+HSvYQXeQAeBLRMtaDc7nVEZ6/cgsIHXe3n\nOjEFFQE3OCNlWH5zZ1Vlu52Pzk0VSd7/DjwdSbgG8J77deGiLo58I2FWxD2C04wv\neV2X/Ya4pi/vcJwGBBPyP7CERcvnj/FuicaHuoH/zmAhXgWhY8mI13UtsBeMR5li\nI1pELiz9AgMBAAECggEAIG3UeOrrx+qcmCPkE79dUAVX1S8Ah4FiZjqul/32DFba\nsPfKEH66CMfPuA3KyFKLANQ5ZfLNlGrW7SMj/AEH7mSEovfhhQ3jtR4PSi78r43N\nkwkaBC9t4JZLkcO7AFWrCves5S1K6RQVoWetOJvjHBk+2qrMx2i1fwbYWVLbc0gp\n5l3XzWFm5zvDBinwq2/ckqyGYetkNtcd05liCaABo+va3sff9L4xi5PCqPFiZIj6\nxuJYrYSHi+x/55bJncLC3DuAzFew5E8l1icYy9x7dmBJLdSYP0F2y/WtUrU9iBQI\nCIhjfGZNtqh1NheazPJTDpVMa3M/3f2i50FauQtxkQKBgQDlKhfrhr1lLQyy98zk\n+I5ZYC1QmDnr6HS8yGEsaPYheKeOvv6RJ0unKRPDMTQ9DvIGvG9t70wFeKnBfaYL\nHH8t30DKYE9CYy/TuDOpKMinBwkB0mXV2x1+Vzpr4kLSEB1hSD/AgZou0NLAUq50\nqkhtfj15bL+46bfwrGeqdKLyuQKBgQDad0FG17osYza640YFgkwb+R7MRpAjgpUU\nXV+azkV0CLuBZqYXWsfA/khffoIM9t6aoL/Fbn7bKxFQR7K3o3adfqROP11QHYfB\nbxB97/64vBc8mRJ/sKxH6AP6RIzAi3PtPkWAEDCZjDEcv+6YGgbCYnt6Sw7wQWcD\nyybVetq6ZQKBgAJ6qxmUMpZWn22MOr47ZibXYIYfr3i64hBsxohZdlg0WvOzY0Ok\nvi/HxPv2m08Ry1KBVV9GGHdyr7t1JYe3PjT71lKaKiFYu1q6Am0REOKls9Y+NXXT\n0gTc4rfqEbj+DaNQycfGXymkfrMv8c03TmNI21dl8skIVkIXS2PPsTeZAoGBALrU\nyBd8wHPbeV/EpApsDwjROPx70CL+Nt5OqEds5krAeRLGJX7NnQ04qc45E6FgsqjM\nlpSS1Zw7rbfZSUbxXax9NKjSWcv9JS9Q+2qoh0+XU8v4ILDg98Ua7+PlIfY8jKy0\n150Yu2dlVE8A+VxMzcEJlg3VCPaBCEdfQlvJkCtdAoGAILL14N6vkf0tuxVqMu58\nF8ISs2UYvr5PkMSgfCLNHKrk6SfrUXn35V6PFQYtXtG8uFlUx4rGGkMyei4BX8Vl\nb8bPEPze3HagbszYZLpXs4MFFXbq2nGG+uYAjwaKNrkrdabSg9b8l58R9xOW5iV9\n+EFcba/IOPT7/okDudSlg74=\n-----END PRIVATE KEY-----\n",
-  "client_email": "chroma-deployer@cds-capston.iam.gserviceaccount.com",
-  "client_id": "109964689952734624728",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/chroma-deployer%40cds-capston.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
+
