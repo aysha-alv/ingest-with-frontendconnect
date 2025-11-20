@@ -91,7 +91,8 @@ gcloud run deploy exueed-api \
   --timeout 900 \
   --port 8000 \
   --min-instances 0 \
-  --max-instances 10
+  --max-instances 10 \
+  --cpu-boost
 
 echo ""
 echo "✅ Deployment complete!"

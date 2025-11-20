@@ -8,8 +8,9 @@ Provides endpoints for:
 """
 
 import os
+import logging
 from typing import Dict, List, Optional
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query as FastAPIQuery
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from dotenv import load_dotenv
@@ -17,7 +18,11 @@ from sentence_transformers import SentenceTransformer
 from neo4j import GraphDatabase
 from openai import OpenAI
 from qdrant_client import QdrantClient
-from qdrant_client.models import Filter, FieldCondition, MatchValue, MatchAny, Query
+from qdrant_client.models import Filter, FieldCondition, MatchValue, MatchAny
+
+# Configure logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 # Optional: Groq for faster/cheaper RAG (falls back to OpenAI if not available)
 try:
@@ -31,51 +36,90 @@ load_dotenv()
 app = FastAPI(title="Exueed Oncology API", version="1.0.0")
 
 # CORS middleware for website integration
-# Production only - no localhost
+# Allow both custom domain and Cloud Run URL
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://exueed.com",
-        "https://www.exueed.com"
+        "https://www.exueed.com",
+        "https://exueed-frontend-794803318556.us-central1.run.app",  # Cloud Run frontend URL
+        "https://exueed-frontend-4mb2et4raa-uc.a.run.app",  # Alternative Cloud Run URL format
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# Initialize connections
-openai_client = OpenAI(api_key=os.getenv('OPENAI_API_KEY'))
+# Initialize OpenAI client lazily to avoid blocking if key is missing
+openai_client = None
 
-# Load PubMedBERT model (this takes time on first load)
-# Print status for Cloud Run logs
-print("🔄 Loading PubMedBERT model...")
-try:
-    embedding_model = SentenceTransformer('microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext')
-    print("✅ PubMedBERT model loaded successfully")
-except Exception as e:
-    print(f"❌ Error loading PubMedBERT: {e}")
-    raise
+def get_openai_client():
+    """Lazy load OpenAI client to avoid blocking startup."""
+    global openai_client
+    if openai_client is None:
+        api_key = os.getenv('OPENAI_API_KEY')
+        if not api_key:
+            raise ValueError("OPENAI_API_KEY not set in environment")
+        openai_client = OpenAI(api_key=api_key)
+        logger.info("✅ OpenAI client initialized")
+    return openai_client
 
-# Initialize Groq if available (faster/cheaper alternative to OpenAI)
+# Load PubMedBERT model lazily (on first use) to avoid blocking startup
+# This allows Cloud Run to start the container faster
+embedding_model = None
+
+def get_embedding_model():
+    """Lazy load the embedding model on first use."""
+    global embedding_model
+    if embedding_model is None:
+        print("🔄 Loading PubMedBERT model (first request)...")
+        try:
+            embedding_model = SentenceTransformer('microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext')
+            print("✅ PubMedBERT model loaded successfully")
+        except Exception as e:
+            logger.error(f"❌ Error loading PubMedBERT: {e}")
+            raise
+    return embedding_model
+
+# Initialize Groq lazily if available (faster/cheaper alternative to OpenAI)
 groq_client = None
-if GROQ_AVAILABLE and os.getenv('GROQ_API_KEY'):
-    try:
-        groq_client = Groq(api_key=os.getenv('GROQ_API_KEY'))
-        print("✅ Groq client initialized (using for RAG)")
-    except Exception as e:
-        print(f"⚠️  Groq initialization failed: {e}, falling back to OpenAI")
-        groq_client = None
-else:
-    print("ℹ️  Groq not available, using OpenAI for RAG")
 
-# Initialize Qdrant
-qdrant_url = os.getenv('QDRANT_URL', 'http://localhost:6333')
-qdrant_api_key = os.getenv('QDRANT_API_KEY')
-if qdrant_api_key:
-    qdrant_client = QdrantClient(url=qdrant_url, api_key=qdrant_api_key)
-else:
-    qdrant_client = QdrantClient(url=qdrant_url)
+def get_groq_client():
+    """Lazy load Groq client to avoid blocking startup."""
+    global groq_client
+    if groq_client is None and GROQ_AVAILABLE:
+        api_key = os.getenv('GROQ_API_KEY')
+        if api_key:
+            try:
+                groq_client = Groq(api_key=api_key)
+                logger.info("✅ Groq client initialized (using for RAG)")
+            except Exception as e:
+                logger.warning(f"⚠️  Groq initialization failed: {e}, falling back to OpenAI")
+                groq_client = None
+        else:
+            logger.info("ℹ️  Groq not available, using OpenAI for RAG")
+    return groq_client
+
+# Initialize Qdrant lazily to avoid blocking startup
+qdrant_client = None
 qdrant_collection = "oncology_documents"
+
+def get_qdrant_client():
+    """Lazy load Qdrant client to avoid blocking startup."""
+    global qdrant_client
+    if qdrant_client is None:
+        qdrant_url = os.getenv('QDRANT_URL', 'http://localhost:6333')
+        qdrant_api_key = os.getenv('QDRANT_API_KEY')
+        try:
+            if qdrant_api_key:
+                qdrant_client = QdrantClient(url=qdrant_url, api_key=qdrant_api_key)
+            else:
+                qdrant_client = QdrantClient(url=qdrant_url)
+            logger.info(f"✅ Qdrant client initialized: {qdrant_url}")
+        except Exception as e:
+            logger.error(f"❌ Qdrant initialization failed: {e}")
+            raise
+    return qdrant_client
 
 # Initialize Neo4j (handle both NEO4J_USER and NEO4J_USERNAME)
 neo4j_uri = os.getenv('NEO4J_URI', 'bolt://localhost:7687')
@@ -83,22 +127,32 @@ neo4j_user = os.getenv('NEO4J_USER') or os.getenv('NEO4J_USERNAME', 'neo4j')
 neo4j_password = os.getenv('NEO4J_PASSWORD')
 
 # Only initialize Neo4j if URI is not localhost (won't work in Cloud Run)
+# Don't block startup - connect lazily on first use
 neo4j_driver = None
-if neo4j_uri and not ('localhost' in neo4j_uri or '127.0.0.1' in neo4j_uri):
-    try:
-        neo4j_driver = GraphDatabase.driver(
-            neo4j_uri,
-            auth=(neo4j_user, neo4j_password)
-        )
-        # Test connection
-        with neo4j_driver.session() as session:
-            session.run("RETURN 1")
-        print("✅ Neo4j connected")
-    except Exception as e:
-        print(f"⚠️  Neo4j connection failed: {e}")
-        neo4j_driver = None
-else:
-    print("ℹ️  Neo4j URI is localhost - skipping (won't work in Cloud Run)")
+def get_neo4j_driver():
+    """Lazy load Neo4j driver to avoid blocking startup."""
+    global neo4j_driver
+    if neo4j_driver is None:
+        neo4j_uri = os.getenv('NEO4J_URI', 'bolt://localhost:7687')
+        neo4j_user = os.getenv('NEO4J_USER') or os.getenv('NEO4J_USERNAME', 'neo4j')
+        neo4j_password = os.getenv('NEO4J_PASSWORD')
+        
+        if neo4j_uri and not ('localhost' in neo4j_uri or '127.0.0.1' in neo4j_uri):
+            try:
+                neo4j_driver = GraphDatabase.driver(
+                    neo4j_uri,
+                    auth=(neo4j_user, neo4j_password)
+                )
+                # Test connection
+                with neo4j_driver.session() as session:
+                    session.run("RETURN 1")
+                logger.info("✅ Neo4j connected")
+            except Exception as e:
+                logger.warning(f"⚠️  Neo4j connection failed: {e}")
+                neo4j_driver = None
+        else:
+            logger.info("ℹ️  Neo4j URI is localhost - skipping (won't work in Cloud Run)")
+    return neo4j_driver
 
 
 # Request/Response models
@@ -146,18 +200,20 @@ class SearchResponse(BaseModel):
 
 def generate_embedding(text: str) -> List[float]:
     """Generate PubMedBERT embedding for text."""
-    embedding = embedding_model.encode(text, convert_to_numpy=True)
+    model = get_embedding_model()
+    embedding = model.encode(text, convert_to_numpy=True)
     return embedding.tolist()
 
 
 def retrieve_chunks_rag(question: str, limit: int = 20) -> List:
     """
     Enhanced retrieval using RAG pipeline approach.
-    Prefers treatment sections and methods.
+    Tries filtered search first (prefers treatment sections), falls back to unfiltered if no results.
     """
     query_embedding = generate_embedding(question)
+    client = get_qdrant_client()
     
-    # Filter to prefer treatment-related sections (from embed_and_search.py)
+    # First try with filter to prefer treatment-related sections
     flt = Filter(
         should=[
             FieldCondition(key="section", match=MatchValue(value="treatment")),
@@ -168,13 +224,30 @@ def retrieve_chunks_rag(question: str, limit: int = 20) -> List:
         ]
     )
     
-    results = qdrant_client.query_points(
+    try:
+        results = client.query_points(
+            collection_name=qdrant_collection,
+            query=query_embedding,
+            limit=limit,
+            with_payload=True,
+            with_vectors=False,
+            query_filter=flt
+        )
+        
+        # If we got results, return them
+        if results.points:
+            return results.points
+    except Exception as e:
+        logger.warning(f"Filtered search failed: {e}, trying unfiltered")
+    
+    # Fallback: search without filter if filtered search returned no results
+    logger.info("No results with filter, trying unfiltered search")
+    results = client.query_points(
         collection_name=qdrant_collection,
         query=query_embedding,
         limit=limit,
         with_payload=True,
-        with_vectors=False,
-        query_filter=flt
+        with_vectors=False
     )
     
     return results.points
@@ -194,23 +267,40 @@ def build_rag_context(points: List) -> str:
 def generate_rag_response(question: str, context: str, use_groq: bool = True) -> str:
     """
     Generate RAG response using Groq (if available) or OpenAI.
-    Uses the prompt format from chat_rag.py.
+    Uses a very flexible prompt that always provides helpful answers.
     """
-    prompt = f"""You are an oncology expert. Answer ONLY using the context.
+    # Check if context is empty or too short
+    if not context or len(context.strip()) < 50:
+        return "No relevant documents found in the knowledge base for this question."
+    
+    prompt = f"""You are an expert oncology assistant. Answer the question using the provided clinical trial documents.
 
-CONTEXT:
+CLINICAL TRIAL DOCUMENTS:
 {context}
 
 QUESTION:
 {question}
 
-Give a precise medical answer with citations (Source 1), (Source 2).
-If the answer is not in the context, say "Not found in the retrieved documents."
+INSTRUCTIONS:
+- ALWAYS provide a helpful answer using the available sources
+- You MUST reference at least 3 different sources in your answer using proper citation format: [Source 1], [Source 2], [Source 3], etc.
+- Format citations inline like this: "According to [Source 1]..." or "Studies show [Source 2, Source 3] that..."
+- Be flexible and interpret the question broadly - use related information even if it's not an exact match
+- For patient-specific questions (age, cancer type, Gleason scores, stages), provide general treatment options from similar cases
+- If specific details aren't in the context, use the most relevant information available and explain it applies to similar cases
+- Combine information from multiple sources to provide comprehensive answers
+- NEVER say "Not found" or "not in the retrieved documents" - always provide the best available answer using the sources
+- Focus on treatment options, outcomes, side effects, and evidence from the clinical trials provided
+- If multiple treatment approaches exist, mention all relevant options from different sources
+- At the end of your answer, include a "References" section listing all cited sources in order: [Source 1] doc_id, [Source 2] doc_id, etc.
+
+Provide a comprehensive, evidence-based answer that cites at least 3 sources with properly formatted citations:
 """
     
-    if use_groq and groq_client:
+    groq = get_groq_client()
+    if use_groq and groq:
         try:
-            response = groq_client.chat.completions.create(
+            response = groq.chat.completions.create(
                 model="llama-3.3-70b-versatile",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.3
@@ -221,7 +311,8 @@ If the answer is not in the context, say "Not found in the retrieved documents."
             use_groq = False
     
     # Fallback to OpenAI
-    response = openai_client.chat.completions.create(
+    client = get_openai_client()
+    response = client.chat.completions.create(
         model=os.getenv('OPENAI_MODEL', 'gpt-4o'),
         messages=[
             {"role": "system", "content": "You are an expert oncology assistant. Answer questions based on the provided clinical trial documents."},
@@ -233,13 +324,16 @@ If the answer is not in the context, say "Not found in the retrieved documents."
 
 
 @app.get("/")
+@app.get("/health")
 def root():
+    """Health check endpoint - responds immediately without loading model."""
     return {
         "message": "Exueed Oncology API",
         "status": "running",
         "version": "1.0.0",
         "endpoints": {
             "chat": "/api/chat",
+            "agent_query": "/api/agent/query",
             "search": "/api/search",
             "patient_comparison": "/api/patient-comparison",
             "stats": "/api/stats"
@@ -256,7 +350,8 @@ async def chat(request: ChatRequest):
     """
     try:
         # Use enhanced RAG retrieval (from embed_and_search.py)
-        search_results = retrieve_chunks_rag(request.query, limit=20)
+        # Get at least 30 documents to ensure we have enough for 3+ sources
+        search_results = retrieve_chunks_rag(request.query, limit=30)
         
         if not search_results:
             return ChatResponse(
@@ -268,23 +363,26 @@ async def chat(request: ChatRequest):
         # Build context using RAG pipeline format (from chat_rag.py)
         context = build_rag_context(search_results)
         
-        # Extract sources for response
+        # Extract sources for response - ensure we include at least top 10 sources
+        # This gives the LLM enough options to cite at least 3
         sources = []
-        for i, result in enumerate(search_results, 1):
+        for i, result in enumerate(search_results[:15], 1):  # Include top 15 sources
             payload = result.payload
+            score = getattr(result, 'score', 0.0)
             sources.append({
                 "doc_id": payload.get('doc_id', 'unknown'),
                 "cancer_type": payload.get('cancer_type', 'N/A'),
                 "section": payload.get('section', 'N/A'),
                 "chunk_type": payload.get('chunk_type', 'N/A'),
-                "score": float(result.score) if hasattr(result, 'score') else 0.0
+                "score": float(score)
             })
         
         # Query Neo4j for ontology relationships (optional enhancement)
         ontology_docs = []
-        if neo4j_driver is not None:
+        driver = get_neo4j_driver()
+        if driver is not None:
             try:
-                with neo4j_driver.session() as session:
+                with driver.session() as session:
                     ontology_results = session.run("""
                         MATCH (d:Document)-[:HAS_ONTOLOGY_TERM]->(o:OntologyTerm)
                         WHERE toLower(o.code) CONTAINS toLower($query) OR toLower(o.name) CONTAINS toLower($query)
@@ -297,12 +395,13 @@ async def chat(request: ChatRequest):
                 print(f"Neo4j ontology query error: {e}")
         
         # Generate response using RAG pipeline (Groq if available, else OpenAI)
-        use_groq = groq_client is not None
+        use_groq = get_groq_client() is not None
         answer = generate_rag_response(request.query, context, use_groq=use_groq)
         
         # Calculate confidence (based on Qdrant search scores)
         if search_results:
-            avg_score = sum(r.score for r in search_results if hasattr(r, 'score')) / len(search_results)
+            scores = [getattr(r, 'score', 0.0) for r in search_results]
+            avg_score = sum(scores) / len(scores) if scores else 0.0
             confidence = min(0.95, max(0.5, avg_score * 1.2))  # Scale cosine similarity to confidence
         else:
             confidence = 0.5
@@ -314,8 +413,100 @@ async def chat(request: ChatRequest):
         )
     
     except Exception as e:
-        import traceback
-        raise HTTPException(status_code=500, detail=f"{str(e)}\n{traceback.format_exc()}")
+        import logging
+        logger = logging.getLogger(__name__)
+        logger.error(f"Error in chat endpoint: {str(e)}", exc_info=True)
+        raise HTTPException(status_code=500, detail="Internal server error. Please try again.")
+
+
+@app.post("/api/agent/query")
+@app.get("/api/agent/query")
+async def agent_query(
+    request: Optional[ChatRequest] = None,
+    question: Optional[str] = FastAPIQuery(None, description="The question to answer (GET)"),
+    mode: Optional[str] = FastAPIQuery("naive", description="Query mode (naive or enhanced)")
+):
+    """
+    Agent/chatbot endpoint for answering oncology questions using RAG pipeline.
+    Supports both POST (with ChatRequest body) and GET (with query params) for frontend compatibility.
+    Uses enhanced retrieval from embed_and_search.py and chat_rag.py.
+    """
+    try:
+        # Handle both POST (body) and GET (query params)
+        if request and request.query:
+            query_text = request.query
+        elif question:
+            query_text = question
+        else:
+            raise HTTPException(status_code=400, detail="Missing 'query' or 'question' parameter")
+        
+        # Use enhanced RAG retrieval (from embed_and_search.py)
+        # Get at least 30 documents for better answers with multiple sources
+        search_results = retrieve_chunks_rag(query_text, limit=30)
+        
+        if not search_results:
+            return {
+                "response": "No relevant documents found in the knowledge base.",
+                "sources": [],
+                "confidence": 0.0
+            }
+        
+        # Build context using RAG pipeline format (from chat_rag.py)
+        context = build_rag_context(search_results)
+        
+        # Extract sources for response - include top 15 to ensure LLM has options for 3+ sources
+        sources = []
+        for i, result in enumerate(search_results[:15], 1):  # Include top 15 sources
+            payload = result.payload
+            score = getattr(result, 'score', 0.0)
+            sources.append({
+                "doc_id": payload.get('doc_id', 'unknown'),
+                "cancer_type": payload.get('cancer_type', 'N/A'),
+                "section": payload.get('section', 'N/A'),
+                "chunk_type": payload.get('chunk_type', 'N/A'),
+                "score": float(score)
+            })
+        
+        # Query Neo4j for ontology relationships (optional enhancement)
+        ontology_docs = []
+        driver = get_neo4j_driver()
+        if driver is not None:
+            try:
+                with driver.session() as session:
+                    ontology_results = session.run("""
+                        MATCH (d:Document)-[:HAS_ONTOLOGY_TERM]->(o:OntologyTerm)
+                        WHERE toLower(o.code) CONTAINS toLower($query) OR toLower(o.name) CONTAINS toLower($query)
+                        RETURN d.doc_id as doc_id, collect(o.code) as ontology_terms
+                        LIMIT 5
+                    """, query=query_text)
+                    
+                    ontology_docs = [record for record in ontology_results]
+            except Exception as e:
+                print(f"Neo4j ontology query error: {e}")
+        
+        # Generate response using RAG pipeline (Groq if available, else OpenAI)
+        use_groq = get_groq_client() is not None
+        answer = generate_rag_response(query_text, context, use_groq=use_groq)
+        
+        # Calculate confidence (based on Qdrant search scores)
+        if search_results:
+            scores = [getattr(r, 'score', 0.0) for r in search_results]
+            avg_score = sum(scores) / len(scores) if scores else 0.0
+            confidence = min(0.95, max(0.5, avg_score * 1.2))  # Scale cosine similarity to confidence
+        else:
+            confidence = 0.5
+        
+        return {
+            "response": answer,
+            "sources": sources,
+            "confidence": confidence
+        }
+    
+    except Exception as e:
+        import logging
+        logger = logging.getLogger(__name__)
+        logger.error(f"Error in chat endpoint: {str(e)}", exc_info=True)
+        raise HTTPException(status_code=500, detail="Internal server error. Please try again.")
 
 
 @app.post("/api/patient-comparison", response_model=PatientComparisonResponse)
@@ -355,7 +546,8 @@ async def patient_comparison(request: PatientComparisonRequest):
         qdrant_filter = Filter(must=filter_conditions) if filter_conditions else None
         
         # Search Qdrant with filters
-        search_response = qdrant_client.query_points(
+        client = get_qdrant_client()
+        search_response = client.query_points(
             collection_name=qdrant_collection,
             query=query_embedding,
             query_filter=qdrant_filter,
@@ -450,9 +642,10 @@ async def patient_comparison(request: PatientComparisonRequest):
         
         # Query Neo4j for patient characteristics (only if connected)
         treatment_options = []
-        if neo4j_driver is not None:
+        driver = get_neo4j_driver()
+        if driver is not None:
             try:
-                with neo4j_driver.session() as session:
+                with driver.session() as session:
                     # Get treatment options
                     treatment_query = """
                         MATCH (d:Document)-[:DESCRIBES_TREATMENT]->(t:Treatment)
@@ -503,7 +696,8 @@ async def patient_comparison(request: PatientComparisonRequest):
         )
     
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        logger.error(f"Error in patient_comparison endpoint: {str(e)}", exc_info=True)
+        raise HTTPException(status_code=500, detail="Internal server error. Please try again.")
 
 
 @app.post("/api/search", response_model=SearchResponse)
@@ -522,7 +716,8 @@ async def search(request: SearchRequest):
             )
         
         # Search Qdrant
-        search_response = qdrant_client.query_points(
+        client = get_qdrant_client()
+        search_response = client.query_points(
             collection_name=qdrant_collection,
             query=query_embedding,  # Direct vector list
             query_filter=qdrant_filter,
@@ -548,7 +743,8 @@ async def search(request: SearchRequest):
         )
     
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        logger.error(f"Error in patient_comparison endpoint: {str(e)}", exc_info=True)
+        raise HTTPException(status_code=500, detail="Internal server error. Please try again.")
 
 
 @app.get("/api/stats")
@@ -559,7 +755,8 @@ async def get_stats():
     """
     try:
         # Qdrant stats
-        collection_info = qdrant_client.get_collection(qdrant_collection)
+        client = get_qdrant_client()
+        collection_info = client.get_collection(qdrant_collection)
         count = collection_info.points_count
         
         # Neo4j stats (only if connected)
@@ -568,9 +765,10 @@ async def get_stats():
         treatments = []
         neo4j_connected = False
         
-        if neo4j_driver is not None:
+        driver = get_neo4j_driver()
+        if driver is not None:
             try:
-                with neo4j_driver.session() as session:
+                with driver.session() as session:
                     doc_result = session.run("MATCH (d:Document) RETURN count(d) as count")
                     doc_count = doc_result.single()['count'] if doc_result.peek() else 0
                     
@@ -596,7 +794,8 @@ async def get_stats():
             "status": "healthy"
         }
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        logger.error(f"Error in patient_comparison endpoint: {str(e)}", exc_info=True)
+        raise HTTPException(status_code=500, detail="Internal server error. Please try again.")
 
 
 if __name__ == "__main__":
